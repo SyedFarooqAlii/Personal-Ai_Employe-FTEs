@@ -1,0 +1,14 @@
+{
+  "name": "email-mcp-server",
+  "version": "1.0.0",
+  "description": "Email MCP Server for AI Employee - Send emails via Gmail API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "googleapis": "^131.0.0"
+  }
+}

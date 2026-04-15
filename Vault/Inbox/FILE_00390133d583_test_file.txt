@@ -1,0 +1,11 @@
+Test file for AI Employee Bronze Tier
+======================================
+
+This is a test file to verify the Filesystem Watcher is working correctly.
+
+Contents:
+- Test line 1
+- Test line 2
+- Test line 3
+
+Please process this file and create an action item.

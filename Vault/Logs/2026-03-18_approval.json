@@ -1,0 +1,348 @@
+[
+  {
+    "timestamp": "2026-03-18T14:38:25.975417",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_testexamplecom_2026-03-18_14-38-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.695785",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.723781",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.750786",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_messaging-digest-noreplylinke_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.783784",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.815782",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.860311",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.924328",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:25.970357",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-50-25.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:26.011321",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_notificationsgithubcom_2026-03-18_14-50-26.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:50:26.055148",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_14-50-26.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:54:59.665232",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-54-59.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:54:59.744582",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-54-59.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:54:59.804405",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-54-59.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:54:59.869667",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_notificationsgithubcom_2026-03-18_14-54-59.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.002336",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_14-54-59.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.100306",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_careersofsticacom_2026-03-18_14-55-00.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.152298",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.197295",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.273545",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:55:00.376536",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-55-00.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T14:57:01.517912",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-57-01.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T15:23:19.256071",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_15-23-19.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.560641",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.635468",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.695357",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.739388",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_notificationsgithubcom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.805156",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.840548",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_careersofsticacom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.874029",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.905598",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:40:58.929597",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:32.725633",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-45-32.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:32.872921",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-45-32.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:32.944266",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_17-45-32.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.027311",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_notificationsgithubcom_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.149962",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.200986",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_careersofsticacom_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.241002",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.272143",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T17:45:33.305127",
+    "action": "approval_created",
+    "target": "C:\\Users\\PMLS\\Documents\\GitHub\\Personal-Ai_Employe-FTEs\\Vault\\Pending_Approval\\APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md",
+    "details": {
+      "type": "send_email"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T23:14:51.310919",
+    "action": "email_sent",
+    "target": "Vault\\Approved\\APPROVAL_send_email_syedfarooqali15_2026-03-18_22-55-25.md",
+    "details": {
+      "to": "syedfarooqali15@gmail.com",
+      "subject": "Re: dum dum tereon"
+    }
+  },
+  {
+    "timestamp": "2026-03-18T23:28:02.471160",
+    "action": "email_sent",
+    "target": "Vault\\Approved\\APPROVAL_send_email_syedfarooqali15_2026-03-18_23-25-19.md",
+    "details": {
+      "to": "syedfarooqali15@gmail.com",
+      "subject": "Re: TEST - Please reply to this email"
+    }
+  }
+]

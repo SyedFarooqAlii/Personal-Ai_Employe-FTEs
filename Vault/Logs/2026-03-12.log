@@ -1,0 +1,701 @@
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Session path: C:\Users\PMLS\AppData\Roaming\linkedin_session
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Keywords: pricing, quote, service, interested, demo, cost
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Auto-post: False
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Starting LinkedInWatcher
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Vault path: C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\Vault
+2026-03-12 14:03:52 - LinkedInWatcher - INFO - Check interval: 60 seconds
+2026-03-12 14:03:54 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:04:25 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:06:25 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:06:25 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:07:27 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:08:05 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:10:05 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:10:05 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:11:06 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:11:40 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:13:40 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:13:40 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:14:41 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:15:13 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:17:13 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:17:13 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:18:15 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:18:47 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:20:47 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:20:47 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Session path: C:\Users\PMLS\AppData\Roaming\linkedin_session
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Keywords: pricing, quote, service, interested, demo, cost
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Auto-post: False
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Starting LinkedInWatcher
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Vault path: C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\Vault
+2026-03-12 14:21:07 - LinkedInWatcher - INFO - Check interval: 30 seconds
+2026-03-12 14:21:08 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:21:40 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:21:48 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=97388
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=97388
+  - [pid=97388] <gracefully close start>
+  - [pid=97388] <kill>
+  - [pid=97388] <will force kill>
+  - [pid=97388] taskkill stderr: ERROR: The process "97388" not found.
+  - [pid=97388] <process did exit: exitCode=21, signal=null>
+  - [pid=97388] starting temporary directories cleanup
+  - [pid=97388] finished temporary directories cleanup
+  - [pid=97388] <gracefully close end>
+
+2026-03-12 14:21:48 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:22:50 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:23:22 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:25:22 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:25:22 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:26:23 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:26:56 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:28:56 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:28:56 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:29:57 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:30:29 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:32:30 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:32:30 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:33:31 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:34:04 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:36:04 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:36:04 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:37:05 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:37:06 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.linkedin.com/
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-12 14:37:06 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:38:07 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:38:07 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.linkedin.com/
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-12 14:38:07 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:39:08 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:39:08 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.linkedin.com/
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-12 14:39:08 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:40:09 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:40:10 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.linkedin.com/
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-12 14:40:10 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:54:12 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:54:41 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-12 14:54:41 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:55:43 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:56:15 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 14:58:15 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 14:58:16 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 14:59:17 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 14:59:50 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:01:50 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:01:50 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:02:52 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:03:26 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:05:26 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:05:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:06:28 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:07:00 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:09:00 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:09:00 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:10:02 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:10:35 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:12:35 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:12:35 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:13:37 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:14:09 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:16:09 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:16:09 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:17:11 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:17:43 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:19:43 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:19:43 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:20:45 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:21:28 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 15:23:28 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 15:23:28 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 15:24:29 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-12 15:25:01 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-12 19:53:03 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-12 19:53:20 - LinkedInWatcher - DEBUG - No new items found
+2026-03-12 23:10:05 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 02:25:27 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-13 02:25:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:30:02 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:30:10 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-13 15:30:10 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:31:14 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:31:29 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-13 15:31:29 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:32:31 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:32:34 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-13 15:32:34 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:33:40 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:34:49 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:36:49 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 15:36:49 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:37:54 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:38:26 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:40:26 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 15:40:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:41:55 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:42:26 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:44:26 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 15:44:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:45:31 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:46:04 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:48:04 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 15:48:05 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:49:10 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:49:41 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:51:02 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 15:51:02 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:52:08 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:52:37 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgFOvgtUdVPPpwAAAZzm02sXb66ncM-eEBUpINi4odbMdNKVPvGmJg4CN72032POWtQaoieguCT6BOIrqUoIbQRrXauWzw?ut=1ptp6HtHaI_Y81"
+
+2026-03-13 15:52:37 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:53:42 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:53:48 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 15:53:48 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:54:53 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:55:24 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 15:57:24 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 15:57:25 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 15:58:30 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 15:59:01 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:01:01 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:01:02 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:02:05 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:02:36 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:04:36 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:04:37 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:05:43 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:05:51 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:05:51 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:06:55 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:07:26 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:09:26 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:09:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:10:32 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:10:55 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgGoZliy6xACxgAAAZzm5DUJ4VnO2Yclvb_nD1ICNMAolgGmpprzjJiZynUh6E1kbpn3vCkI5mujjEPXwu2xEs9-r5M5tQ?ut=1qKBxOiLa-_Y81"
+
+2026-03-13 16:10:55 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:12:00 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:12:12 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:12:12 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:13:17 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:13:34 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgESmFeq60wmtwAAAZzm5r9YFkFN01LKxBa7oWrujwHSY5Y_XwpnlBq8z6lrH6aMFWdl29mMD78igdzukCwkSVNLozdkyg?ut=2npxgar4_1_Y81"
+
+2026-03-13 16:13:34 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:14:39 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:14:52 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:14:52 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:15:58 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:16:30 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:18:30 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:18:31 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:19:35 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:19:41 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:19:41 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:20:45 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:20:54 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:20:54 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:21:59 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:22:08 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:22:08 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:23:12 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:23:23 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:23:23 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:24:28 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:24:46 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgGRGP6t0VP_CAAAAZzm8PVNeI4kHPMF0jnenVg71iC2yi5UQT97WYdP9WrIBHbwyWlV_j02iXHV9ERhuW7J__RNaHkTIA?ut=2hywJpyxnc_Y81"
+
+2026-03-13 16:24:46 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:25:50 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:25:56 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:25:56 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:27:00 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:27:07 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:27:07 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:28:12 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:28:19 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:28:19 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:29:21 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:29:27 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:29:27 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:30:32 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:31:00 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgG6pWTgZA0abwAAAZzm9o1uNtpfdnvoaxNUeeaMxJRQw48ZQ8r8V0i6TCbH2dMzjM6ATP5zKYbszM5-4BuJumz3wXvUgw?ut=1r2LxcyI3i_Y81"
+
+2026-03-13 16:31:00 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:32:04 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:32:35 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:34:35 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:34:36 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:35:40 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:35:45 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://www.linkedin.com/", waiting until "load"
+
+2026-03-13 16:35:45 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:36:49 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=94624
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=94624
+  - [pid=94624] <gracefully close start>
+  - [pid=94624] <kill>
+  - [pid=94624] <will force kill>
+  - [pid=94624] taskkill stderr: ERROR: The process "94624" not found.
+  - [pid=94624] <process did exit: exitCode=21, signal=null>
+  - [pid=94624] starting temporary directories cleanup
+  - [pid=94624] finished temporary directories cleanup
+  - [pid=94624] <gracefully close end>
+
+2026-03-13 16:36:49 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:37:53 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=99200
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=99200
+  - [pid=99200] <gracefully close start>
+  - [pid=99200] <kill>
+  - [pid=99200] <will force kill>
+  - [pid=99200] taskkill stderr: ERROR: The process "99200" not found.
+  - [pid=99200] <process did exit: exitCode=21, signal=null>
+  - [pid=99200] starting temporary directories cleanup
+  - [pid=99200] finished temporary directories cleanup
+  - [pid=99200] <gracefully close end>
+
+2026-03-13 16:37:53 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:38:57 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:39:02 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:39:02 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:40:06 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=84400
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=84400
+  - [pid=84400] <gracefully close start>
+  - [pid=84400] <kill>
+  - [pid=84400] <will force kill>
+  - [pid=84400] taskkill stderr: ERROR: The process "84400" not found.
+  - [pid=84400] <process did exit: exitCode=21, signal=null>
+  - [pid=84400] starting temporary directories cleanup
+  - [pid=84400] finished temporary directories cleanup
+  - [pid=84400] <gracefully close end>
+
+2026-03-13 16:40:06 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:41:11 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=98564
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=98564
+  - [pid=98564] <gracefully close start>
+  - [pid=98564] <kill>
+  - [pid=98564] <will force kill>
+  - [pid=98564] taskkill stderr: ERROR: The process "98564" not found.
+  - [pid=98564] <process did exit: exitCode=21, signal=null>
+  - [pid=98564] starting temporary directories cleanup
+  - [pid=98564] finished temporary directories cleanup
+  - [pid=98564] <gracefully close end>
+
+2026-03-13 16:41:11 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:42:15 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:42:30 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgEXFo470YVFagAAAZznATZgF2OjKu5TMQK-iPqsxXWruy5tuZbNWBclnfgtUjp-vrT-pHqbkDb0ScSeA05cQsCxAPbQAw?ut=33XnSPGDnu_Y81"
+
+2026-03-13 16:42:30 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:43:35 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:44:06 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:45:19 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:45:19 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:46:24 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:46:42 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+    - waiting for" https://www.linkedin.com/uas/login-submit" navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgF0wPkKK_7drAAAAZznBQErn0Gj5-lXjP2nmZO9hD4MRKAd3ZzEiFGYMU8WpffLKbblzaBZG_AwHm3uCnkXI09wMRMrJg?ut=0um2GTTNvy_Y81"
+
+2026-03-13 16:46:42 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:47:46 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=102072
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=102072
+  - [pid=102072] <gracefully close start>
+  - [pid=102072] <kill>
+  - [pid=102072] <will force kill>
+  - [pid=102072] taskkill stderr: ERROR: The process "102072" not found.
+  - [pid=102072] <process did exit: exitCode=21, signal=null>
+  - [pid=102072] starting temporary directories cleanup
+  - [pid=102072] finished temporary directories cleanup
+  - [pid=102072] <gracefully close end>
+
+2026-03-13 16:47:46 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:48:48 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:48:54 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:48:54 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:49:59 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:50:05 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:50:05 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:51:09 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:51:21 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:51:21 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:52:26 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:52:45 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 16:52:45 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:53:49 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 16:54:20 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 16:56:20 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 16:56:21 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:57:24 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=91612
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=91612
+  - [pid=91612] <gracefully close start>
+  - [pid=91612] <kill>
+  - [pid=91612] <will force kill>
+  - [pid=91612] taskkill stderr: ERROR: The process "91612" not found.
+  - [pid=91612] <process did exit: exitCode=21, signal=null>
+  - [pid=91612] starting temporary directories cleanup
+  - [pid=91612] finished temporary directories cleanup
+  - [pid=91612] <gracefully close end>
+
+2026-03-13 16:57:24 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:58:28 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=43868
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=43868
+  - [pid=43868] <gracefully close start>
+  - [pid=43868] <kill>
+  - [pid=43868] <will force kill>
+  - [pid=43868] taskkill stderr: ERROR: The process "43868" not found.
+  - [pid=43868] <process did exit: exitCode=21, signal=null>
+  - [pid=43868] starting temporary directories cleanup
+  - [pid=43868] finished temporary directories cleanup
+  - [pid=43868] <gracefully close end>
+
+2026-03-13 16:58:28 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 16:59:32 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=80336
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=80336
+  - [pid=80336] <gracefully close start>
+  - [pid=80336] <kill>
+  - [pid=80336] <will force kill>
+  - [pid=80336] taskkill stderr: ERROR: The process "80336" not found.
+  - [pid=80336] <process did exit: exitCode=21, signal=null>
+  - [pid=80336] starting temporary directories cleanup
+  - [pid=80336] finished temporary directories cleanup
+  - [pid=80336] <gracefully close end>
+
+2026-03-13 16:59:32 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:00:37 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 17:01:07 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 17:02:01 - LinkedInWatcher - ERROR - Error checking LinkedIn: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("[data-control-name=\"nav_digest\"]") to be visible
+
+2026-03-13 17:02:01 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:03:04 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=91624
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=91624
+  - [pid=91624] <gracefully close start>
+  - [pid=91624] <kill>
+  - [pid=91624] <will force kill>
+  - [pid=91624] taskkill stderr: ERROR: The process "91624" not found.
+  - [pid=91624] <process did exit: exitCode=21, signal=null>
+  - [pid=91624] starting temporary directories cleanup
+  - [pid=91624] finished temporary directories cleanup
+  - [pid=91624] <gracefully close end>
+
+2026-03-13 17:03:04 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:04:08 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=100804
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=100804
+  - [pid=100804] <gracefully close start>
+  - [pid=100804] <kill>
+  - [pid=100804] <will force kill>
+  - [pid=100804] taskkill stderr: ERROR: The process "100804" not found.
+  - [pid=100804] <process did exit: exitCode=21, signal=null>
+  - [pid=100804] starting temporary directories cleanup
+  - [pid=100804] finished temporary directories cleanup
+  - [pid=100804] <gracefully close end>
+
+2026-03-13 17:04:08 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:05:13 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=98340
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=98340
+  - [pid=98340] <gracefully close start>
+  - [pid=98340] <kill>
+  - [pid=98340] <will force kill>
+  - [pid=98340] taskkill stderr: ERROR: The process "98340" not found.
+  - [pid=98340] <process did exit: exitCode=21, signal=null>
+  - [pid=98340] starting temporary directories cleanup
+  - [pid=98340] finished temporary directories cleanup
+  - [pid=98340] <gracefully close end>
+
+2026-03-13 17:05:13 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:06:17 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 17:06:49 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 17:08:49 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 17:08:50 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:09:55 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=102008
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=102008
+  - [pid=102008] <gracefully close start>
+  - [pid=102008] <kill>
+  - [pid=102008] <will force kill>
+  - [pid=102008] taskkill stderr: ERROR: The process "102008" not found.
+  - [pid=102008] <process did exit: exitCode=21, signal=null>
+  - [pid=102008] starting temporary directories cleanup
+  - [pid=102008] finished temporary directories cleanup
+  - [pid=102008] <gracefully close end>
+
+2026-03-13 17:09:55 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:10:59 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=101364
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=101364
+  - [pid=101364] <gracefully close start>
+  - [pid=101364] <kill>
+  - [pid=101364] <will force kill>
+  - [pid=101364] taskkill stderr: ERROR: The process "101364" not found.
+  - [pid=101364] <process did exit: exitCode=21, signal=null>
+  - [pid=101364] starting temporary directories cleanup
+  - [pid=101364] finished temporary directories cleanup
+  - [pid=101364] <gracefully close end>
+
+2026-03-13 17:10:59 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:12:03 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=91920
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=91920
+  - [pid=91920] <gracefully close start>
+  - [pid=91920] <kill>
+  - [pid=91920] <will force kill>
+  - [pid=91920] taskkill stderr: ERROR: The process "91920" not found.
+  - [pid=91920] <process did exit: exitCode=21, signal=null>
+  - [pid=91920] starting temporary directories cleanup
+  - [pid=91920] finished temporary directories cleanup
+  - [pid=91920] <gracefully close end>
+
+2026-03-13 17:12:03 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:13:07 - LinkedInWatcher - INFO - Loading LinkedIn...
+2026-03-13 17:13:39 - LinkedInWatcher - WARNING - LinkedIn timeout - may need login
+2026-03-13 17:15:39 - LinkedInWatcher - ERROR - Login required - please log in manually
+2026-03-13 17:15:40 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:16:43 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=100536
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=100536
+  - [pid=100536] <gracefully close start>
+  - [pid=100536] <kill>
+  - [pid=100536] <will force kill>
+  - [pid=100536] taskkill stderr: ERROR: The process "100536" not found.
+  - [pid=100536] <process did exit: exitCode=21, signal=null>
+  - [pid=100536] starting temporary directories cleanup
+  - [pid=100536] finished temporary directories cleanup
+  - [pid=100536] <gracefully close end>
+
+2026-03-13 17:16:43 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:17:47 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=104232
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=104232
+  - [pid=104232] <gracefully close start>
+  - [pid=104232] <kill>
+  - [pid=104232] <will force kill>
+  - [pid=104232] taskkill stderr: ERROR: The process "104232" not found.
+  - [pid=104232] <process did exit: exitCode=21, signal=null>
+  - [pid=104232] starting temporary directories cleanup
+  - [pid=104232] finished temporary directories cleanup
+  - [pid=104232] <gracefully close end>
+
+2026-03-13 17:17:47 - LinkedInWatcher - DEBUG - No new items found
+2026-03-13 17:18:54 - LinkedInWatcher - ERROR - Error checking LinkedIn: BrowserType.launch_persistent_context: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+<launched> pid=96268
+Call log:
+  - <launching> C:\Users\PMLS\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --user-data-dir=C:\Users\PMLS\AppData\Roaming\linkedin_session --remote-debugging-pipe about:blank
+  - <launched> pid=96268
+  - [pid=96268] <gracefully close start>
+  - [pid=96268] <kill>
+  - [pid=96268] <will force kill>
+  - [pid=96268] taskkill stderr: ERROR: The process "96268" not found.
+  - [pid=96268] <process did exit: exitCode=21, signal=null>
+  - [pid=96268] starting temporary directories cleanup
+  - [pid=96268] finished temporary directories cleanup
+  - [pid=96268] <gracefully close end>
+
+2026-03-13 17:18:54 - LinkedInWatcher - DEBUG - No new items found

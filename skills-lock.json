@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "skills": {
+    "browsing-with-playwright": {
+      "source": "bilalmk/todo_correct",
+      "sourceType": "github",
+      "computedHash": "f73daf75e38650c202e61f652a26578db157f8423e8bcf283bcd93b441641461"
+    },
+    "gmail-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor Gmail for new important emails"
+    },
+    "whatsapp-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor WhatsApp Web for urgent messages"
+    },
+    "linkedin-watcher": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Monitor LinkedIn and auto-post business content"
+    },
+    "hitl-approval-workflow": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Human-in-the-Loop approval workflow"
+    },
+    "plan-generator": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Generate Plan.md files for complex tasks"
+    },
+    "email-mcp": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Email MCP server for sending emails"
+    },
+    "scheduler": {
+      "source": "local",
+      "sourceType": "local",
+      "description": "Schedule recurring tasks via cron/Task Scheduler"
+    }
+  }
+}

@@ -1,0 +1,415 @@
+2026-03-18 14:42:34 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 14:42:34 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 14:42:34 - GmailWatcher - INFO - Refreshing expired token...
+2026-03-18 14:42:38 - GmailWatcher - INFO - Token saved to C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\token.json
+2026-03-18 14:42:38 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 14:42:38 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 14:42:38 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 14:42:38 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 14:42:38 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 14:42:43 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Sakhawat just messaged you.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_anni paado podlaam.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_how are you.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Docker You  Docker  Ready for Action.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Docker You  Docker  Ready for Action.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Bitget Coupon arrival notification.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 14:42:43 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-42-43_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 14:44:44 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 14:44:44 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-44-44_bol beyyy.md
+2026-03-18 14:50:11 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 14:50:11 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 14:50:11 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 14:50:11 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 14:50:11 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 14:50:11 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 14:50:11 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 14:50:25 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_disha pomiii.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_bol beyyy.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_messaging-digest-noreplylinke_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_Sakhawat just messaged you.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Sakhawat Hussain via LinkedIn <messaging-digest-noreply@linkedin.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_anni paado podlaam.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_how are you.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_Docker You  Docker  Ready for Action.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_Docker You  Docker  Ready for Action.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 14:50:25 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-50-25.md
+2026-03-18 14:50:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-25_Bitget Coupon arrival notification.md
+2026-03-18 14:50:26 - GmailWatcher - INFO - Created approval request for new sender: Bitget <service@send010.mail.bitget.com>
+2026-03-18 14:50:26 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_notificationsgithubcom_2026-03-18_14-50-26.md
+2026-03-18 14:50:26 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-26_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 14:50:26 - GmailWatcher - INFO - Created approval request for new sender: "vercel[bot]" <notifications@github.com>
+2026-03-18 14:50:26 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_14-50-26.md
+2026-03-18 14:50:26 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-50-26_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 14:50:26 - GmailWatcher - INFO - Created approval request for new sender: "The Batch @ DeepLearning.AI" <thebatch@deeplearning.ai>
+2026-03-18 14:54:33 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 14:54:33 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 14:54:33 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 14:54:33 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 14:54:33 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 14:54:33 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 14:54:33 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 14:54:59 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 14:54:59 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-54-59.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-54-59_Docker You  Docker  Ready for Action.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 14:54:59 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_14-54-59.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-54-59_Docker You  Docker  Ready for Action.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 14:54:59 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-54-59.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-54-59_Bitget Coupon arrival notification.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created approval request for new sender: Bitget <service@send010.mail.bitget.com>
+2026-03-18 14:54:59 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_notificationsgithubcom_2026-03-18_14-54-59.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-54-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 14:54:59 - GmailWatcher - INFO - Created approval request for new sender: "vercel[bot]" <notifications@github.com>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_14-54-59.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-54-59_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: "The Batch @ DeepLearning.AI" <thebatch@deeplearning.ai>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_careersofsticacom_2026-03-18_14-55-00.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-55-00_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: "career@sofstica.com" <career@sofstica.com>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-55-00_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-55-00_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_14-55-00.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-55-00_Support request updated Frozen Asset  3412263.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: "CK (Support)" <support@bitget.com>
+2026-03-18 14:55:00 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_14-55-00.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-55-00_Bitget P2P trading.md
+2026-03-18 14:55:00 - GmailWatcher - INFO - Created approval request for new sender: Bitget <service@send010.mail.bitget.com>
+2026-03-18 14:57:01 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 14:57:01 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_14-57-01.md
+2026-03-18 14:57:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_14-57-01_dishaa pomiii.md
+2026-03-18 14:57:01 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 15:23:19 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 15:23:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15gmailcom_2026-03-18_15-23-19.md
+2026-03-18 15:23:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_15-23-19_.md
+2026-03-18 15:23:19 - GmailWatcher - INFO - Created approval request for new sender: Farooq Ali <syedfarooqali15@gmail.com>
+2026-03-18 15:38:50 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 15:38:50 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 15:38:50 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 15:38:50 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 15:38:50 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 15:38:50 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 15:38:50 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 15:38:51 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-18 15:40:51 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-18 15:42:51 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-18 17:40:48 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 17:40:48 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 17:40:48 - GmailWatcher - INFO - Refreshing expired token...
+2026-03-18 17:40:52 - GmailWatcher - INFO - Token saved to C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\token.json
+2026-03-18 17:40:52 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 17:40:52 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 17:40:52 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 17:40:52 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 17:40:52 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 17:40:58 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Docker You  Docker  Ready for Action.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Docker You  Docker  Ready for Action.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Bitget Coupon arrival notification.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: Bitget <service@send010.mail.bitget.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_notificationsgithubcom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: "vercel[bot]" <notifications@github.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: "The Batch @ DeepLearning.AI" <thebatch@deeplearning.ai>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_careersofsticacom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: "career@sofstica.com" <career@sofstica.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 17:40:58 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-40-58.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-40-58_Support request updated Frozen Asset  3412263.md
+2026-03-18 17:40:58 - GmailWatcher - INFO - Created approval request for new sender: "CK (Support)" <support@bitget.com>
+2026-03-18 17:44:22 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 17:44:23 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 17:44:23 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 17:44:23 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 17:44:23 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 17:44:23 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 17:44:23 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 17:44:23 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-03-18 17:45:28 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 17:45:28 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 17:45:28 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 17:45:28 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 17:45:28 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 17:45:28 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 17:45:28 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 17:45:32 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 17:45:32 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-32_dum dum tereon.md
+2026-03-18 17:45:32 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-45-32.md
+2026-03-18 17:45:32 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-32_Docker You  Docker  Ready for Action.md
+2026-03-18 17:45:32 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 17:45:32 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_no-replynotifydockercom_2026-03-18_17-45-32.md
+2026-03-18 17:45:32 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-32_Docker You  Docker  Ready for Action.md
+2026-03-18 17:45:32 - GmailWatcher - INFO - Created approval request for new sender: Docker <no-reply@notify.docker.com>
+2026-03-18 17:45:32 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_servicesend010mailbitgetco_2026-03-18_17-45-32.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-32_Bitget Coupon arrival notification.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: Bitget <service@send010.mail.bitget.com>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_notificationsgithubcom_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: "vercel[bot]" <notifications@github.com>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatchdeeplearningai_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: "The Batch @ DeepLearning.AI" <thebatch@deeplearning.ai>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_careersofsticacom_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: "career@sofstica.com" <career@sofstica.com>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: Support <support@bitget.com>
+2026-03-18 17:45:33 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_supportbitgetcom_2026-03-18_17-45-33.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-45-33_Support request updated Frozen Asset  3412263.md
+2026-03-18 17:45:33 - GmailWatcher - INFO - Created approval request for new sender: "CK (Support)" <support@bitget.com>
+2026-03-18 17:54:32 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 17:54:32 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 17:54:32 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 17:54:32 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 17:54:32 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 17:54:32 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 17:54:32 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 17:54:36 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_dum dum tereon.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Docker You  Docker  Ready for Action.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Docker You  Docker  Ready for Action.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Bitget Coupon arrival notification.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 17:54:36 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-54-36_Support request updated Frozen Asset  3412263.md
+2026-03-18 17:59:50 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 17:59:50 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 17:59:50 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 17:59:50 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 17:59:50 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 17:59:50 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 17:59:50 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 17:59:54 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_dum dum tereon.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Docker You  Docker  Ready for Action.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Docker You  Docker  Ready for Action.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Bitget Coupon arrival notification.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 17:59:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_17-59-54_Support request updated Frozen Asset  3412263.md
+2026-03-18 18:26:53 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 18:26:53 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 18:26:53 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 18:26:53 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 18:26:53 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 18:26:53 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 18:26:53 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 18:26:59 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_dummm summm tereonnn.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_dum dum tereon.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Docker You  Docker  Ready for Action.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Docker You  Docker  Ready for Action.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Bitget Coupon arrival notification.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 18:26:59 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-26-59_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 18:27:56 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 18:27:56 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-27-56_dummm summm tereonnn.md
+2026-03-18 18:28:18 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 18:28:18 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_18-28-18_dummm summm tereonnn.md
+2026-03-18 19:37:58 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-18 19:37:58 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-18 19:37:58 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-18 21:02:00 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:02:00 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-00_Tell me about the Ai Employe workflow please reply.md
+2026-03-18 21:02:17 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 21:02:17 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 21:02:17 - GmailWatcher - INFO - Refreshing expired token...
+2026-03-18 21:02:17 - GmailWatcher - INFO - Token saved to C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\token.json
+2026-03-18 21:02:17 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 21:02:17 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 21:02:17 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 21:02:17 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 21:02:17 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 21:02:25 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Tell me about the Ai Employe workflow please reply.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_dummm summm tereonnn.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_dum dum tereon.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Docker You  Docker  Ready for Action.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Docker You  Docker  Ready for Action.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Bitget Coupon arrival notification.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:02:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-02-25_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 21:02:25 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:04:13 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:04:13 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-04-13_Tell me about the Ai Employe workflow please reply.md
+2026-03-18 21:13:25 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 21:13:25 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 21:13:25 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 21:13:25 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 21:13:25 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 21:13:25 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 21:13:25 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 21:13:30 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Tell me about the Ai Employe workflow please reply.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_dummm summm tereonnn.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_dum dum tereon.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Docker You  Docker  Ready for Action.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Docker You  Docker  Ready for Action.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Bitget Coupon arrival notification.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:13:30 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-13-30_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 21:13:30 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:24:54 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:24:54 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-24-54_Please reply - need your help.md
+2026-03-18 21:24:54 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:25:23 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:25:23 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-25-23_Please reply - need your help.md
+2026-03-18 21:25:40 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:25:40 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-25-40_Please reply - need your help.md
+2026-03-18 21:26:02 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:30:55 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:30:55 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-30-55_Please reply.md
+2026-03-18 21:30:55 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:31:25 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:31:25 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-31-25_Please reply.md
+2026-03-18 21:31:42 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 21:31:42 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-31-42_Please reply.md
+2026-03-18 21:32:34 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-34_Please reply - need your help.md
+2026-03-18 21:32:34 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 21:32:46 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 21:32:46 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 21:32:46 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 21:32:46 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 21:32:46 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 21:32:46 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 21:32:46 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 21:32:50 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: Please reply
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Please reply.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: Please reply - need your help
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Please reply - need your help.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: "Tell me about the Ai Employe workflow please reply"
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Tell me about the Ai Employe workflow please reply.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: dummm summm tereonnn
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_dummm summm tereonnn.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: dum dum tereon
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_dum dum tereon.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Docker You  Docker  Ready for Action.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Docker You  Docker  Ready for Action.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Bitget Coupon arrival notification.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatch_2026-03-18_21-32-50.md
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created approval request for email needing reply: Self-Driving On U.S. Freeways, Open LLM Tops Agentic Leaderboard, Anthropic Sparks Controversy, Efficient Agentic Search
+2026-03-18 21:32:50 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_21-32-50_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 22:57:56 - GmailWatcher - ERROR - Error checking Gmail: [Errno 11001] getaddrinfo failed
+2026-03-18 22:57:56 - GmailWatcher - ERROR - Error checking Gmail: [Errno 11001] getaddrinfo failed
+2026-03-18 22:57:56 - GmailWatcher - ERROR - Error checking Gmail: [Errno 11001] getaddrinfo failed
+2026-03-18 22:57:56 - GmailWatcher - ERROR - Error checking Gmail: [Errno 11001] getaddrinfo failed
+2026-03-18 23:25:15 - GmailWatcher - INFO - Authenticating with Gmail...
+2026-03-18 23:25:15 - GmailWatcher - INFO - Loaded existing token
+2026-03-18 23:25:15 - GmailWatcher - INFO - Refreshing expired token...
+2026-03-18 23:25:15 - GmailWatcher - INFO - Token saved to C:\Users\PMLS\Documents\GitHub\Personal-Ai_Employe-FTEs\token.json
+2026-03-18 23:25:16 - GmailWatcher - INFO - Gmail API service initialized
+2026-03-18 23:25:16 - GmailWatcher - INFO - Gmail Watcher initialized
+2026-03-18 23:25:16 - GmailWatcher - INFO - Query: is:unread is:important
+2026-03-18 23:25:16 - GmailWatcher - INFO - Check interval: 120s
+2026-03-18 23:25:16 - GmailWatcher - INFO - Starting Gmail Watcher...
+2026-03-18 23:25:19 - GmailWatcher - INFO - Found 10 new email(s)
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_syedfarooqali15_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: TEST - Please reply to this email
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_TEST - Please reply to this email.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Docker You  Docker  Ready for Action.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Docker You  Docker  Ready for Action.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Bitget Coupon arrival notification.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_thebatch_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: Self-Driving On U.S. Freeways, Open LLM Tops Agentic Leaderboard, Anthropic Sparks Controversy, Efficient Agentic Search
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Self-Driving On US Freeways Open LLM Tops Agentic .md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_career_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: Automatic reply: Subject: Application for Junior Software Engineer (Frontend)
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Automatic reply Subject Application for Junior Sof.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_support_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: Request [[Bitget]P2P Order ID: 1315317380251381761 -Buyer Ticket#3411699] Share your feedback with us
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Request BitgetP2P Order ID 1315317380251381761 -Bu.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_support_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: Request [Frozen Asset Ticket#3412263] Share your feedback with us
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Approval request created: APPROVAL_send_email_support_2026-03-18_23-25-19.md
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created approval request for email needing reply: [Support request updated] Frozen Asset | #3412263
+2026-03-18 23:25:19 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-25-19_Support request updated Frozen Asset  3412263.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 23:26:01 - GmailWatcher - INFO - Found 1 new email(s)
+2026-03-18 23:26:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-26-01_TEST - Please reply to this email.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-26-01_TEST - Please reply to this email.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Found 3 new email(s)
+2026-03-18 23:26:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-26-01_TEST - Please reply to this email.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 23:26:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-26-01_Request Frozen Asset Ticket3412263 Share your feed.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-18 23:26:01 - GmailWatcher - INFO - Created action file: EMAIL_2026-03-18_23-26-01_Support request updated Frozen Asset  3412263.md
+2026-03-18 23:26:01 - GmailWatcher - INFO - Email marked as needing reply - Qwen Code will create approval if needed
+2026-03-19 07:01:52 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 07:01:52 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 07:01:53 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 07:01:55 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at oauth2.googleapis.com
+2026-03-19 13:36:18 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 13:36:18 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 13:36:18 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)
+2026-03-19 13:36:21 - GmailWatcher - ERROR - Error checking Gmail: EOF occurred in violation of protocol (_ssl.c:2427)

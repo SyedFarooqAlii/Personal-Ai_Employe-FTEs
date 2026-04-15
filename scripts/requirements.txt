@@ -1,0 +1,55 @@
+# AI Employee - Python Dependencies
+# Gold Tier Requirements
+# Install with: pip install -r requirements.txt
+# Or with uv: uv pip install -r requirements.txt
+
+# =============================================================================
+# CORE DEPENDENCIES (All Tiers)
+# =============================================================================
+
+# File system monitoring
+watchdog>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+colorlog>=6.7.0
+
+# =============================================================================
+# SILVER TIER DEPENDENCIES
+# =============================================================================
+
+# Gmail API
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# Browser automation (WhatsApp, LinkedIn, Social Media)
+playwright>=1.40.0
+
+# =============================================================================
+# GOLD TIER DEPENDENCIES
+# =============================================================================
+
+# Odoo integration (XML-RPC for accounting)
+# (Built-in Python xmlrpc.client - no install needed)
+
+# HTTP requests for APIs
+requests>=2.31.0
+
+# Data processing
+pandas>=2.0.0
+
+# =============================================================================
+# INSTALLATION COMMANDS
+# =============================================================================
+# 
+# 1. Install all dependencies:
+#    pip install -r requirements.txt
+#
+# 2. Install Playwright browsers:
+#    playwright install
+#
+# 3. Start Odoo (Docker required):
+#    cd odoo && docker-compose up -d
+#
+# =============================================================================

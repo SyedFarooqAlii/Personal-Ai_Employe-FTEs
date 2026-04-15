@@ -1,0 +1,41 @@
+# Ultra-Simplified Odoo - No Network Creation
+# Uses host network mode to avoid Windows Docker issues
+
+services:
+  db:
+    image: postgres:15
+    container_name: odoo_postgres
+    environment:
+      - POSTGRES_DB=odoo_db
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - odoo-db-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    network_mode: host
+
+  odoo:
+    image: odoo:19.0
+    container_name: odoo_community
+    depends_on:
+      - db
+    ports:
+      - "8069:8069"
+    environment:
+      - HOST=localhost
+      - PORT=5432
+      - USER=odoo
+      - PASSWORD=odoo
+    volumes:
+      - odoo-web-data:/var/lib/odoo
+    restart: unless-stopped
+    command: --workers=2 --max-cron-threads=1
+    network_mode: host
+
+volumes:
+  odoo-db-data:
+    driver: local
+  odoo-web-data:
+    driver: local

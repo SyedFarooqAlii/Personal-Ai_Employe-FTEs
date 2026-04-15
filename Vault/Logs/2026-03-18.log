@@ -1,0 +1,10 @@
+2026-03-18 22:55:22,882 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-18 22:55:22,891 - INFO - Gmail authenticated!
+2026-03-18 22:55:22,892 - INFO - ============================================================
+2026-03-18 22:55:22,892 - INFO - GMAIL WATCHER - SILVER TIER
+2026-03-18 22:55:22,892 - INFO - Creating approval files for emails needing reply
+2026-03-18 22:55:22,893 - INFO - ============================================================
+2026-03-18 22:57:46,886 - ERROR - Error checking emails: [Errno 11001] getaddrinfo failed
+2026-03-18 22:58:46,895 - ERROR - Error checking emails: Unable to find the server at gmail.googleapis.com
+2026-03-19 07:01:55,535 - ERROR - Error checking emails: Unable to find the server at oauth2.googleapis.com
+2026-03-19 13:35:21,161 - ERROR - Error checking emails: EOF occurred in violation of protocol (_ssl.c:2427)

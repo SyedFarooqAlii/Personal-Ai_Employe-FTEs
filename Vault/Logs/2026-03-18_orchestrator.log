@@ -1,0 +1,460 @@
+2026-03-18 14:58:31 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 14:58:32 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 14:58:32 - Orchestrator - INFO - Found 56 pending item(s) to process
+2026-03-18 14:58:32 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these files in Needs_Action folder: EMAIL_2026-03-17_15-40-36_Docker You  Docker  Ready for ...
+2026-03-18 15:00:56 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 15:00:56 - Orchestrator - DEBUG - Output: **Categorization complete!** 
+
+**Summary:**
+- **44 files** ready to archive (informational/resolved)
+- **8 files** need attention (4 GitHub build failures + 4 LinkedIn messages)
+- **4 files** are Bitget trading notifications (can archive)
+
+Would you like me to proceed with moving the files to `/Done`? I'll need you to approve the file operations. Alternatively, I can provide you with the exact file lists for each category so you can move them manually.
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Bitget Coupon arrival notification.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Support request updated Frozen Asset  3412263.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Bitget P2P trading.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-40-36_Bitget P2P trading.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Bitget Coupon arrival notification.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Support request updated Frozen Asset  3412263.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Bitget P2P trading.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-45-06_Bitget P2P trading.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-48-43_how are you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-48-43_how are you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-49-07_how are you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-49-07_how are you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-50-56_anni paado podlaam.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-50-56_anni paado podlaam.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-51-08_anni paado podlaam.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_15-51-08_anni paado podlaam.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_16-14-15_Sakhawat just messaged you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_16-14-15_Sakhawat just messaged you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_16-17-49_Sakhawat just messaged you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-17_16-17-49_Sakhawat just messaged you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Sakhawat just messaged you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Sakhawat just messaged you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_anni paado podlaam.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_anni paado podlaam.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_how are you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_how are you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Bitget Coupon arrival notification.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-42-43_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-44-00_bol beyyy.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-44-00_bol beyyy.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-44-44_bol beyyy.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-44-44_bol beyyy.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-02_disha pomiii.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-02_disha pomiii.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_disha pomiii.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_disha pomiii.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_bol beyyy.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_bol beyyy.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Sakhawat just messaged you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Sakhawat just messaged you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_anni paado podlaam.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_anni paado podlaam.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_how are you.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_how are you.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Bitget Coupon arrival notification.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-25_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-26_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-26_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-26_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-50-26_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Bitget Coupon arrival notification.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-54-59_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Support request updated Frozen Asset  3412263.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Bitget P2P trading.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-55-00_Bitget P2P trading.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-56-05_dishaa pomiii.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-56-05_dishaa pomiii.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-57-01_dishaa pomiii.md to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Moved EMAIL_2026-03-18_14-57-01_dishaa pomiii.meta.json to Done
+2026-03-18 15:00:56 - Orchestrator - INFO - Successfully processed 56 item(s)
+2026-03-18 15:00:56 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 15:00:56 - Orchestrator - INFO - Orchestration cycle complete. Processed 56 item(s).
+2026-03-18 15:25:26 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 15:25:26 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 15:25:26 - Orchestrator - INFO - Found 2 pending item(s) to process
+2026-03-18 15:25:26 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these files in Needs_Action folder: EMAIL_2026-03-18_15-22-12_.md, EMAIL_2026-03-18_15-23-19...
+2026-03-18 15:28:05 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 15:28:05 - Orchestrator - DEBUG - Output: I've processed both files. Here's the summary:
+
+## Email Processing Summary
+
+**Both emails contain identical content:**
+- **From/To:** Farooq Ali (self-message)
+- **Content:** "you fromm aaaa disha pomii" (informal message)
+- **Priority:** High
+
+### File 1: `EMAIL_2026-03-18_15-22-12_.md`
+- Status: Pending - ready for processing
+- No approval required
+
+### File 2: `EMAIL_2026-03-18_15-23-19_.md`
+- Status: Pending approval
+- Has HITL approval request in `Vault/Pending_Approval/`
+- Waiting for hum
+2026-03-18 15:28:05 - Orchestrator - INFO - Moved EMAIL_2026-03-18_15-22-12_.md to Done
+2026-03-18 15:28:05 - Orchestrator - INFO - Moved EMAIL_2026-03-18_15-22-12_.meta.json to Done
+2026-03-18 15:28:05 - Orchestrator - INFO - Moved EMAIL_2026-03-18_15-23-19_.md to Done
+2026-03-18 15:28:05 - Orchestrator - INFO - Moved EMAIL_2026-03-18_15-23-19_.meta.json to Done
+2026-03-18 15:28:05 - Orchestrator - INFO - Successfully processed 2 item(s)
+2026-03-18 15:28:05 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 15:28:05 - Orchestrator - INFO - Orchestration cycle complete. Processed 2 item(s).
+2026-03-18 18:27:38 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 18:27:38 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 18:27:38 - Orchestrator - INFO - Found 10 pending item(s) to process
+2026-03-18 18:27:38 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these files in Needs_Action folder: EMAIL_2026-03-18_18-26-59_dummm summm tereonnn.md, EMAIL...
+2026-03-18 18:28:07 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 18:28:07 - Orchestrator - DEBUG - Output: Now I'll analyze and process each email. Let me categorize them and take appropriate actions:
+
+## Email Analysis Summary
+
+| File | Type | Priority | Recommended Action |
+|------|------|----------|-------------------|
+| **dummm summm tereonnn** (2 files) | Personal test emails | Low | Archive - no action needed |
+| **dum dum tereon** | Personal test email | Low | Archive - no action needed |
+| **Docker welcome** | Account verification | Info | Archive - already verified |
+| **Bitget Coupon** | Pr
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_dummm summm tereonnn.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_dummm summm tereonnn.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_dum dum tereon.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_dum dum tereon.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Bitget Coupon arrival notification.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-26-59_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-27-09_dummm summm tereonnn.md to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-27-09_dummm summm tereonnn.meta.json to Done
+2026-03-18 18:28:07 - Orchestrator - INFO - Successfully processed 10 item(s)
+2026-03-18 18:28:07 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 18:28:07 - Orchestrator - INFO - Orchestration cycle complete. Processed 10 item(s).
+2026-03-18 18:28:52 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 18:28:52 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 18:28:52 - Orchestrator - INFO - Found 2 pending item(s) to process
+2026-03-18 18:28:52 - Orchestrator - INFO - Triggering Qwen Code with prompt: Process these files in Needs_Action folder: EMAIL_2026-03-18_18-27-56_dummm summm tereonnn.md, EMAIL...
+2026-03-18 18:29:11 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 18:29:11 - Orchestrator - DEBUG - Output: I've read both files. These appear to be test emails with:
+
+- **Subject:** "dummm summm tereonnn"
+- **From/To:** Farooq Ali (self-sent)
+- **Content:** Empty (no body text)
+- **Status:** Both marked as `pending` with `high` priority
+
+Both files are identical except for the `received` timestamp (22 seconds apart). They appear to be test emails with no actual content to process.
+
+**Recommended actions:**
+1. **Archive both** - Since they contain no meaningful content and appear to be tests
+2. **Move
+2026-03-18 18:29:11 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-27-56_dummm summm tereonnn.md to Done
+2026-03-18 18:29:11 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-27-56_dummm summm tereonnn.meta.json to Done
+2026-03-18 18:29:11 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-28-18_dummm summm tereonnn.md to Done
+2026-03-18 18:29:11 - Orchestrator - INFO - Moved EMAIL_2026-03-18_18-28-18_dummm summm tereonnn.meta.json to Done
+2026-03-18 18:29:11 - Orchestrator - INFO - Successfully processed 2 item(s)
+2026-03-18 18:29:11 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 18:29:11 - Orchestrator - INFO - Orchestration cycle complete. Processed 2 item(s).
+2026-03-18 20:57:52 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 20:57:52 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 20:57:52 - Orchestrator - DEBUG - No pending items to process
+2026-03-18 20:57:52 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 20:57:52 - Orchestrator - INFO - Orchestration cycle complete. Processed 0 item(s).
+2026-03-18 21:21:07 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 21:21:07 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:21:07 - Orchestrator - INFO - Found 21 pending item(s) to process
+2026-03-18 21:21:07 - Orchestrator - INFO - Triggering Qwen Code with prompt: You are an AI Employee assistant. Process these files from the Needs_Action folder:
+
+EMAIL_2026-03-1...
+2026-03-18 21:21:27 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 21:21:27 - Orchestrator - DEBUG - Output: I'd be happy to help process files from the Needs_Action folder! However, I don't see any files attached to your message.
+
+Could you please:
+
+1. **Upload the files** you'd like me to process, or
+2. **Specify the file paths** if they're already in the vault, or
+3. **Describe what needs to be processed** (e.g., "all files in Vault/Needs_Action/")
+
+Once I have the files, I can:
+- Analyze their content
+- Execute required actions (emails, payments, posts, etc.)
+- Move them to appropriate folders (App
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-00_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-00_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_dummm summm tereonnn.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_dummm summm tereonnn.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_dum dum tereon.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_dum dum tereon.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Bitget Coupon arrival notification.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-02-25_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-04-11_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-04-11_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-04-13_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-04-13_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_dummm summm tereonnn.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_dummm summm tereonnn.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_dum dum tereon.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_dum dum tereon.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Bitget Coupon arrival notification.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-13-30_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 21:21:27 - Orchestrator - INFO - Successfully processed 21 item(s)
+2026-03-18 21:21:27 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:21:27 - Orchestrator - INFO - Orchestration cycle complete. Processed 21 item(s).
+2026-03-18 21:26:16 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 21:26:16 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:26:16 - Orchestrator - INFO - Found 4 pending item(s) to process
+2026-03-18 21:26:16 - Orchestrator - INFO - Triggering Qwen Code with prompt: You are an AI Employee assistant. Process these files from the Needs_Action folder:
+
+EMAIL_2026-03-1...
+2026-03-18 21:26:50 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 21:26:50 - Orchestrator - DEBUG - Output: **Analysis:**
+
+I found **4 duplicate files** for the same email (Message ID: `19d01c2f6780f5e1`):
+- All from: Farooq Ali (syedfarooqali15@gmail.com) 
+- Subject: "Please reply - need your help"
+- Priority: High
+- Content: Empty (no body text)
+- Status: Needs reply
+
+**Issue:** These appear to be duplicate captures of the same email, likely from multiple watcher runs. The email body is empty, which suggests either:
+1. The original email had no body content
+2. There was an issue fetching the full co
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-24-54_Please reply - need your help.md to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-24-54_Please reply - need your help.meta.json to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-23_Please reply - need your help.md to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-23_Please reply - need your help.meta.json to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-31_Please reply - need your help.md to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-31_Please reply - need your help.meta.json to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-40_Please reply - need your help.md to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-25-40_Please reply - need your help.meta.json to Done
+2026-03-18 21:26:50 - Orchestrator - INFO - Successfully processed 4 item(s)
+2026-03-18 21:26:50 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:26:50 - Orchestrator - INFO - Orchestration cycle complete. Processed 4 item(s).
+2026-03-18 21:35:15 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 21:35:15 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:35:15 - Orchestrator - INFO - Found 14 pending item(s) to process
+2026-03-18 21:35:15 - Orchestrator - INFO - Triggering Qwen Code with prompt: You are an AI Employee assistant. Process these files from the Needs_Action folder:
+
+EMAIL_2026-03-1...
+2026-03-18 21:36:27 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 21:36:27 - Orchestrator - DEBUG - Output: Based on my analysis of the 14 emails in Needs_Action, here's my processing summary:
+
+## Email Processing Summary
+
+### Test Emails (Empty Content) - 6 items
+These appear to be test emails with subject "Please reply" or similar, sent from Farooq to himself with no actual content:
+- `EMAIL_2026-03-18_21-30-55_Please reply.md` (and 3 duplicates)
+- `EMAIL_2026-03-18_21-32-34_Please reply - need your help.md` (and duplicate)
+- `EMAIL_2026-03-18_21-32-50_dum dum tereon.md`
+- `EMAIL_2026-03-18_21-32-50
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-30-55_Please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-30-55_Please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-25_Please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-25_Please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-32_Please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-32_Please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-42_Please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-31-42_Please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-34_Please reply - need your help.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-34_Please reply - need your help.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Please reply - need your help.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Please reply - need your help.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Tell me about the Ai Employe workflow please reply.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_dummm summm tereonnn.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_dummm summm tereonnn.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_dum dum tereon.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_dum dum tereon.meta.json to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 21:36:27 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Bitget Coupon arrival notification.md to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Moved EMAIL_2026-03-18_21-32-50_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 21:36:28 - Orchestrator - INFO - Successfully processed 14 item(s)
+2026-03-18 21:36:28 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 21:36:28 - Orchestrator - INFO - Orchestration cycle complete. Processed 14 item(s).
+2026-03-18 23:03:25 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 23:03:26 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:03:26 - Orchestrator - INFO - Found 9 pending item(s) to process
+2026-03-18 23:03:26 - Orchestrator - INFO - Triggering Qwen Code with prompt: You are an AI Employee assistant. Process these files from the Needs_Action folder:
+
+EMAIL_2026-03-1...
+2026-03-18 23:04:15 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-24_Please reply.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-24_Please reply - need your help.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-24_Tell me about the Ai Employe workflow please reply.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-25_dummm summm tereonnn.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-25_dum dum tereon.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-25_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-26_Bitget Coupon arrival notification.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-26_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Moved EMAIL_2026-03-18_22-55-27_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 23:04:15 - Orchestrator - INFO - Successfully processed 9 item(s)
+2026-03-18 23:04:15 - Orchestrator - INFO - Executing approved action: send_email
+2026-03-18 23:04:15 - Orchestrator - INFO - Sending email to syedfarooqali15@gmail.com via MCP
+2026-03-18 23:04:37 - Orchestrator - INFO - MCP email sent: Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=858338416309-eet3osk6lcro0c9la0tas309i3rtftm7.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A64352%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.send&state=tXGIdkJrSLZItycAA2TMwXwuezWMwr&code_challenge=2XwS-31NKg_F2JoxREBBstG56GIoWf0OAPvnbzJ_lVs&code_challenge_method=S256&access_type=offline
+[OK] Email sent! Message ID: 19d021ef1ba1fba8
+
+2026-03-18 23:04:37 - Orchestrator - ERROR - Error executing email MCP: 'Orchestrator' object has no attribute '_log_action'
+2026-03-18 23:04:37 - Orchestrator - ERROR - Action failed: 'Orchestrator' object has no attribute '_log_action'
+2026-03-18 23:04:37 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:04:37 - Orchestrator - INFO - Orchestration cycle complete. Processed 9 item(s).
+2026-03-18 23:14:47 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 23:14:47 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:14:47 - Orchestrator - DEBUG - No pending items to process
+2026-03-18 23:14:47 - Orchestrator - INFO - Executing approved action: send_email
+2026-03-18 23:14:47 - Orchestrator - INFO - Sending email to syedfarooqali15@gmail.com via MCP
+2026-03-18 23:14:51 - Orchestrator - INFO - MCP email sent: [OK] Email sent! Message ID: 19d02284f062d163
+
+2026-03-18 23:14:51 - Orchestrator - INFO - Action completed: APPROVAL_send_email_syedfarooqali15_2026-03-18_22-55-25.md
+2026-03-18 23:14:51 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:14:51 - Orchestrator - INFO - Orchestration cycle complete. Processed 0 item(s).
+2026-03-18 23:27:40 - Orchestrator - INFO - Starting orchestration cycle
+2026-03-18 23:27:40 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:27:40 - Orchestrator - INFO - Found 18 pending item(s) to process
+2026-03-18 23:27:40 - Orchestrator - INFO - Triggering Qwen Code with prompt: You are an AI Employee assistant. Process these files from the Needs_Action folder:
+
+EMAIL_2026-03-1...
+2026-03-18 23:27:57 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-18 23:27:57 - Orchestrator - DEBUG - Output: I'd be happy to help process files from the Needs_Action folder! However, I don't see any files attached to your message.
+
+Could you please:
+
+1. **Share the files** you'd like me to process, or
+2. **Let me know the path** to the Needs_Action folder so I can read the files directly
+
+For example, is the folder at:
+- `Vault/Needs_Action/` within this project?
+- Or somewhere else?
+
+Once I can access the files, I'll process them according to the AI Employee workflow (analyze, create action plans, exe
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-03_TEST - Please reply to this email.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-03_TEST - Please reply to this email.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-56_TEST - Please reply to this email.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-57_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-57_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-57_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-24-58_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_TEST - Please reply to this email.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_TEST - Please reply to this email.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Docker You  Docker  Ready for Action.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Docker You  Docker  Ready for Action.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Bitget Coupon arrival notification.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Bitget Coupon arrival notification.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Re SyedFarooqAliiphysical-humanoid-robotics feat A.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Re SyedFarooqAliiphysical-humanoid-robotics feat A.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Self-Driving On US Freeways Open LLM Tops Agentic .md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Self-Driving On US Freeways Open LLM Tops Agentic .meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Automatic reply Subject Application for Junior Sof.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Automatic reply Subject Application for Junior Sof.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Request BitgetP2P Order ID 1315317380251381761 -Bu.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Request BitgetP2P Order ID 1315317380251381761 -Bu.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-25-19_Support request updated Frozen Asset  3412263.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_TEST - Please reply to this email.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_TEST - Please reply to this email.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_Request Frozen Asset Ticket3412263 Share your feed.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_Request Frozen Asset Ticket3412263 Share your feed.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_Support request updated Frozen Asset  3412263.md to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Moved EMAIL_2026-03-18_23-26-01_Support request updated Frozen Asset  3412263.meta.json to Done
+2026-03-18 23:27:57 - Orchestrator - INFO - Successfully processed 18 item(s)
+2026-03-18 23:27:57 - Orchestrator - INFO - Executing approved action: send_email
+2026-03-18 23:27:57 - Orchestrator - INFO - Sending email to syedfarooqali15@gmail.com via MCP
+2026-03-18 23:28:02 - Orchestrator - INFO - MCP email sent: [OK] Email sent! Message ID: 19d02346323bbac8
+
+2026-03-18 23:28:02 - Orchestrator - INFO - Action completed: APPROVAL_send_email_syedfarooqali15_2026-03-18_23-25-19.md
+2026-03-18 23:28:02 - Orchestrator - DEBUG - Dashboard updated successfully
+2026-03-18 23:28:02 - Orchestrator - INFO - Orchestration cycle complete. Processed 18 item(s).
